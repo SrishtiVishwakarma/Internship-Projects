@@ -1,0 +1,145 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.weather-container {
+  width: 100%;
+  max-width: 550px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #b8c5d8;
+  margin-bottom: 30px;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #52627c;
+  border-radius: 10px;
+  background: #202d42;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-form input:focus {
+  border-color: #60a5fa;
+}
+
+.search-form button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #3b82f6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background: #2563eb;
+}
+
+.search-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.weather-card {
+  background: #202d42;
+  padding: 30px 20px;
+  border-radius: 18px;
+  border: 1px solid #35445d;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.weather-card h2 {
+  font-size: 25px;
+}
+
+.condition {
+  color: #93c5fd;
+  margin-top: 12px;
+}
+
+.temperature {
+  font-size: 65px;
+  margin: 15px 0;
+}
+
+.feels {
+  color: #b8c5d8;
+}
+
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 20px 0;
+  border-top: 1px solid #52627c;
+}
+
+.detail span {
+  color: #b8c5d8;
+  font-size: 14px;
+}
+
+.detail h3 {
+  margin-top: 8px;
+}
+
+.updated {
+  color: #94a3b8;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.message {
+  color: #93c5fd;
+}
+
+.error {
+  color: #fca5a5;
+  background: #451f2b;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+footer {
+  color: #94a3b8;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .search-form {
+    flex-direction: column;
+  }
+
+  .search-form button {
+    width: 100%;
+  }
+
+  .temperature {
+    font-size: 50px;
+  }
+}
